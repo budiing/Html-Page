@@ -1,0 +1,407 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>淘宝</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- 右侧悬浮工具栏 -->
+    <div class="right-toolbar">
+      <ul>
+        <li>
+          <a href="#"
+            ><div class="ico">💻</div>
+            <span>桌面版</span></a
+          >
+        </li>
+        <li>
+          <a href="#"
+            ><div class="ico">💬</div>
+            <span>消息</span></a
+          >
+        </li>
+        <li>
+          <a href="#"
+            ><div class="ico">🛒</div>
+            <span>购物车</span></a
+          >
+        </li>
+        <li>
+          <a href="#"
+            ><div class="ico">🧩</div>
+            <span>规则众说</span></a
+          >
+        </li>
+        <li>
+          <a href="#"
+            ><div class="ico">🎧</div>
+            <span>官方客服</span></a
+          >
+        </li>
+        <li>
+          <a href="#"
+            ><div class="ico">✍️</div>
+            <span>反馈</span></a
+          >
+        </li>
+      </ul>
+    </div>
+
+    <!-- 顶部导航 -->
+    <div class="top-nav">
+      <div class="top-nav-inner">
+        <div class="top-nav-left">
+          <span class="login">亲，请登录</span>
+          <a href="#">免费注册</a>
+          <span class="split">|</span>
+          <a href="#">网页无障碍</a>
+          <span class="split">|</span>
+          <a href="#">切换企业版</a>
+        </div>
+        <div class="top-nav-right">
+          <a href="#">已买到的宝贝</a>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">我的淘宝 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">我的足迹</a></li>
+              <li><a href="#">我的卡券包</a></li>
+            </ul>
+          </div>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">🛒 购物车 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">待付款</a></li>
+              <li><a href="#">待发货</a></li>
+              <li><a href="#">待收货</a></li>
+            </ul>
+          </div>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">☆ 收藏夹 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">收藏的宝贝</a></li>
+              <li><a href="#">收藏的店铺</a></li>
+            </ul>
+          </div>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">开店 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">淘宝开店</a></li>
+              <li><a href="#">天猫开店</a></li>
+            </ul>
+          </div>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">千牛卖家中心 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">开店入驻</a></li>
+              <li><a href="#">已卖出的宝贝</a></li>
+              <li><a href="#">卖家培训中心</a></li>
+            </ul>
+          </div>
+          <span class="split">|</span>
+          <div class="dropdown">
+            <a href="#">帮助中心 <span class="arrow">▼</span></a>
+            <ul class="dropdown-menu">
+              <li><a href="#">官方客服</a></li>
+              <li><a href="#">意见反馈</a></li>
+              <li><a href="#">淘宝规则</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Logo + 搜索 -->
+    <div class="search-header">
+      <div class="search-header-inner">
+        <div class="logo">
+          <div class="tb">淘宝</div>
+          <div class="sub">Taobao.com</div>
+        </div>
+        <div class="search-area">
+          <div class="search-box">
+            <div class="search-type">
+              宝贝 <span class="arrow-small">▼</span>
+            </div>
+            <input type="text" placeholder="请输入搜索内容" />
+            <button class="search-btn">搜索</button>
+            <button class="search-btn gray">搜同款</button>
+          </div>
+          <div class="search-channels">
+            <a href="#">天猫</a>
+            <a href="#">淘宝直播</a>
+            <a href="#">阿里企业购</a>
+            <a href="#">司法拍卖</a>
+            <a href="#">天猫超市</a>
+            <a href="#">国家补贴</a>
+            <a href="#">领券中心</a>
+            <a href="#">中秋团圆季</a>
+            <a href="#">全部频道</a>
+          </div>
+        </div>
+        <div class="search-promo">
+          <p>天天领元宝换红包<br />开启淘江湖 ▸</p>
+          <div class="avatar">
+            <img
+              src="https://picsum.photos/seed/taobao-avatar/100/100"
+              alt="头像"
+              onerror="
+                this.onerror = null;
+                this.src =
+                  'https://placehold.co/100x100/ffe0cf/ff5000?text=User';
+              "
+            />
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 主体三栏 -->
+    <div class="main-layout">
+      <div class="main-inner">
+        <!-- 左侧分类 -->
+        <div class="left-category">
+          <ul>
+            <li>
+              <span class="cat-ico">🔥</span
+              ><a href="#">中秋好礼叠券7.8折起</a> / <a href="#">抢券</a>
+            </li>
+            <li>
+              <span class="cat-ico">💻</span><a href="#">电脑</a> /
+              <a href="#">配件</a> / <a href="#">办公</a> / <a href="#">文具</a>
+            </li>
+            <li>
+              <span class="cat-ico">📱</span><a href="#">家电</a> /
+              <a href="#">手机</a> / <a href="#">通信</a> / <a href="#">数码</a>
+            </li>
+            <li>
+              <span class="cat-ico">🏭</span><a href="#">工业品</a> /
+              <a href="#">商业</a> / <a href="#">农业</a> / <a href="#">定制</a>
+            </li>
+            <li>
+              <span class="cat-ico">🛋️</span><a href="#">家具</a> /
+              <a href="#">家装</a> / <a href="#">家居</a> / <a href="#">厨具</a>
+            </li>
+            <li>
+              <span class="cat-ico">👕</span><a href="#">女装</a> /
+              <a href="#">男装</a> / <a href="#">内衣</a> / <a href="#">配饰</a>
+            </li>
+            <li>
+              <span class="cat-ico">👟</span><a href="#">女鞋</a> /
+              <a href="#">男鞋</a> / <a href="#">运动</a> / <a href="#">户外</a>
+            </li>
+            <li>
+              <span class="cat-ico">🚗</span><a href="#">汽车</a> /
+              <a href="#">珠宝</a> / <a href="#">文玩</a> / <a href="#">箱包</a>
+            </li>
+            <li>
+              <span class="cat-ico">🍬</span><a href="#">食品</a> /
+              <a href="#">鲜花</a> / <a href="#">酒水</a> / <a href="#">健康</a>
+            </li>
+            <li>
+              <span class="cat-ico">🍼</span><a href="#">母婴</a> /
+              <a href="#">童装</a> / <a href="#">玩具</a> / <a href="#">宠物</a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- 中间：轮播 + 5卡片 -->
+        <div class="middle-banner">
+          <div class="carousel">
+            <div class="carousel-track">
+              <div class="carousel-item active">
+                <img
+                  src="https://picsum.photos/seed/taobao-b1/1200/320"
+                  alt="轮播图1"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/1200x320/ff5000/ffffff?text=Banner+1';
+                  "
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://picsum.photos/seed/taobao-b2/1200/320"
+                  alt="轮播图2"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/1200x320/ff7a18/ffffff?text=Banner+2';
+                  "
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://picsum.photos/seed/taobao-b3/1200/320"
+                  alt="轮播图3"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/1200x320/ff9a3c/ffffff?text=Banner+3';
+                  "
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://picsum.photos/seed/taobao-b4/1200/320"
+                  alt="轮播图4"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/1200x320/ff5e7e/ffffff?text=Banner+4';
+                  "
+                />
+              </div>
+              <div class="carousel-item">
+                <img
+                  src="https://picsum.photos/seed/taobao-b5/1200/320"
+                  alt="轮播图5"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/1200x320/e8a33d/ffffff?text=Banner+5';
+                  "
+                />
+              </div>
+            </div>
+            <!-- <button class="carousel-btn carousel-prev" onclick="prevSlide()">‹</button>
+        <button class="carousel-btn carousel-next" onclick="nextSlide()">›</button> -->
+            <div class="carousel-dots">
+              <span class="dot active" onclick="goToSlide(0)"></span>
+              <span class="dot" onclick="goToSlide(1)"></span>
+              <span class="dot" onclick="goToSlide(2)"></span>
+              <span class="dot" onclick="goToSlide(3)"></span>
+              <span class="dot" onclick="goToSlide(4)"></span>
+            </div>
+          </div>
+        </div>
+
+        <!-- 右侧登录面板 -->
+        <div class="right-user">
+          <div class="user-card">
+            <div class="user-info">
+              <div class="avatar">
+                <img
+                  src="https://picsum.photos/seed/taobao-avatar/100/100"
+                  alt="头像"
+                  onerror="
+                    this.onerror = null;
+                    this.src =
+                      'https://placehold.co/100x100/ffe0cf/ff5000?text=User';
+                  "
+                />
+              </div>
+              <div>
+                <h4>晚上好</h4>
+                <a href="#">注册</a>
+                <a href="#">开店</a>
+              </div>
+            </div>
+            <div class="login-tip">
+              <h4>登录淘宝后更精彩</h4>
+              <p>嘿！更懂你的推荐，更便捷的搜索</p>
+              <button class="orange-btn">立即登录</button>
+            </div>
+            <div class="user-quick">
+              <ul>
+                <li>
+                  <a href="#"
+                    ><div class="ico">📦</div>
+                    <span>已买到</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><div class="ico">☆</div>
+                    <span>收藏夹</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><div class="ico">🛍️</div>
+                    <span>买过的店</span></a
+                  >
+                </li>
+                <li>
+                  <a href="#"
+                    ><div class="ico">🕐</div>
+                    <span>足迹</span></a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div class="user-coin">
+              <div>
+                <h4>淘金币购物抵钱用</h4>
+                <p>100金币抵1元</p>
+                <button>立即领取</button>
+              </div>
+              <div class="coin-ico">🪙</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 商品区 -->
+    <div class="goods-section">
+      <div class="goods-tabs">
+        <ul>
+          <li>
+            <a href="#"><span class="tab-ico">❤️</span>猜你喜欢</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">🏃</span>户外运动</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">🍿</span>馋嘴零食</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">📷</span>潮电数码</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">👔</span>服饰时尚</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">🏠</span>家装建材</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">📁</span>办公文具</a>
+          </li>
+          <li>
+            <a href="#"><span class="tab-ico">💊</span>健康保健</a>
+          </li>
+        </ul>
+      </div>
+      <div class="goods-grid">
+        <ul id="goodsList"></ul>
+      </div>
+    </div>
+
+    <!-- 页脚 -->
+    <div class="footer">
+      <h4>Taobao | 淘宝</h4>
+      <p>
+        淘宝网是阿里巴巴集团旗下的网络购物平台，为消费者提供多样化、个性化的购物体验。消费者能够从<span>天猫</span>品牌旗舰店、淘宝直播间、买家秀获取相关度高的<span>商品</span>信息，畅享购物生活。
+      </p>
+      <p>
+        淘宝网页通过提供多样化男装、空调、女靴等企业品牌商品和服务，为消费者及<span>采购商</span>提供运动鞋与篮球鞋等购物体验，其中<span>手机</span>、<span>电脑</span>、数码家电等热门商品赢得了用户口碑和良好评价，同时也为淘宝卖家和店铺提供了广阔的<span>商品</span>销售渠道。
+      </p>
+      <p>
+        手机淘宝不定期推出各种活动，在服装、美妆、数码、游戏等行业进行定制推荐，提供担保交易等安全保障服务，并由商家提供退货承诺、破损补寄来保障消费者权益，安心购物的同时还能畅享购物乐趣。
+      </p>
+      <p>
+        除购物以外，淘宝网还贴心提供产品翻译、阅读、办公等生活娱乐工具，让你购物娱乐两不误。淘宝网不仅是购物平台，更是生活好伙伴。
+      </p>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
